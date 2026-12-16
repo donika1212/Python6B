@@ -9,4 +9,4 @@ class Project(BaseModel):
     title: str
     description: Optional[str] = None
     languages: Optional[str] = []
-    lead_developer = Developer
+    lead_developer: Developer
